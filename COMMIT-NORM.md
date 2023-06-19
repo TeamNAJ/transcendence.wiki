@@ -34,4 +34,10 @@ Multi-line description of the content of the commit.
 
 Try to keep the description result oriented not issue oriented.
 
-Possible `close #` for commits that solve issues.
+Possible `close #` for commits that solve issues.|
+
+
+
+Good practices also include not over-using the `git add .` and `git add *` (prefer `git add -u` and manual addition of new files)
+
+Never use `git commit -m` use `git commit` instead and take the time to write decent messages.

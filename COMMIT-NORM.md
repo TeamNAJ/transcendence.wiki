@@ -4,6 +4,7 @@ Here is the commit norm we will follow for this project, the commit message is c
 
 **The title MUST respects this format:**  
 `TAG` `TITLE` (`SCOPE`):  
+
 The `TAG` can be one of the following only:  
 `DOC` : the commit is adding documentation, no code is involved.  
 `ADD` : adding a new feature, a new file of importance.  

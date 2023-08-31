@@ -1,6 +1,6 @@
 
 
-## Liste non exhaustive
+# Liste non exhaustive
 
 ### Cote Front
 
@@ -56,7 +56,7 @@ Les deux outils ont la meme syntaxe.
 Artillery permet de simuler une charge sur le serveur  avec N utilisateurs et avec plusieurs scenarii possible.
 
 
-## Architecture Redux
+# Architecture Redux
 
 L'architecture Redux est une approche populaire pour gérer l'état global d'une application. Elle suit le principe de flux, qui utilise unidirectional data flow pour gérer les données de l'application. La bibliothèque Redux est généralement utilisée en conjonction avec React, mais peut également être utilisée avec d'autres frameworks JavaScript.
 
@@ -107,25 +107,25 @@ Voici un schéma exhaustif de l'architecture Redux :
            +-----------------+
 ```
 
-# Description technique de la phase de développement
+## Description technique de la phase de développement
 
-## Objectif
+### Objectif
 
 L'objectif de cette phase de développement est de mettre en place la gestion du store Redux pour l'application. Cette phase est cruciale pour garantir une gestion de l'état global de l'application prévisible et sûre en utilisant unidirectional data flow.
 
-## Structure de code fournie
+### Structure de code fournie
 
 Au départ de la phase de développement, une structure de code minimal sera fournie à l'équipe pour faciliter la mise en place de Redux dans l'application. Cette structure de code doit être suffisamment claire et concise pour permettre à l'équipe de comprendre rapidement les principes fondamentaux de Redux.
 
-## Prise en main de la gestion du store Redux
+### Prise en main de la gestion du store Redux
 
 Au fur et à mesure de l'avancement du projet, l'équipe sera en mesure de prendre en main pleinement la gestion du store Redux. Cette prise en main nécessitera une bonne connaissance de l'architecture Redux et des principes de l'architecture Flux.
 
-## Connexion des composants au store Redux
+### Connexion des composants au store Redux
 
 Plus précisément, les premiers jours de la phase de développement, l'équipe devra connecter les composants au store Redux pour récupérer l'état (state) et connecter les fonctions de mise à jour du state. Cette étape est cruciale pour permettre à chaque composant de l'application d'accéder à l'état global et le modifier de manière centralisée. Cette approche facilite grandement la maintenance et la compréhension du code, car chaque composant peut accéder à l'état global et modifier les données de manière prévisible.
 
-## Utilisation de TypeScript
+### Utilisation de TypeScript
 
 L'utilisation de TypeScript avec Redux permet de garantir la sécurité du TypeScript en ce qui concerne les types, les fonctions et les interfaces. TypeScript ajoute une couche de sécurité supplémentaire en vérifiant les types de données à la compilation. Cela permet de détecter les erreurs de types et les erreurs de syntaxe avant l'exécution du code, ce qui facilite grandement la maintenance et la correction des bugs.
 

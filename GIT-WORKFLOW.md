@@ -1,3 +1,9 @@
+# Enable local config  
+Make sure to enable local configuration with the following commands  
+``git config core.hooksPath .githooks``  
+``git config user.email youremail@domain.ext``  
+``git config user.name yourname``  
+
 # Commit syntax  
 Here is the commit norm we will follow for this project, the commit message is composed of a title line and a body.
 

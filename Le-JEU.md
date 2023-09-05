@@ -1,3 +1,9 @@
+# LIVE
+# MATCHMAKING
+# ORIGINAL
+# CUSTOM
+# RESPONSIVENESS
+
 # Considerations technique 2D vs 3D
 Le jeu de Pong est un jeu de base en 2D en vue de dessus, dont l'objectif est de simuler une partie de tennis de table. Le concept est simple : deux joueurs, représentés par deux raquettes sous forme de rectangles, se font face sur un plateau en deux dimensions, avec pour objectif de marquer le plus de points possible en faisant rebondir une balle entre les deux raquettes, sans laisser la balle toucher le bord opposé.
 

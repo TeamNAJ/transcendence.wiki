@@ -7,7 +7,7 @@ Welcome to the transcendence wiki!
 * ### [CHARTE GRAPHIQUE](https://github.com/AdrianWeaver/transcendence/wiki/CHARTE-GRAPHIQUE)
 * ### [OUR STACK](https://github.com/AdrianWeaver/transcendence/wiki/Stack-technique)
 
-## [VUES](https://github.com/AdrianWeaver/transcendence/wiki/Vues)
+## MANDATORY VUES
 ***
 
 ### [USER](https://github.com/AdrianWeaver/transcendence/wiki/USER)
@@ -21,5 +21,7 @@ Welcome to the transcendence wiki!
 ### [GAME](https://github.com/AdrianWeaver/transcendence/wiki/Le-JEU)
 ## EXTERNAL RESOURCES
 ***
+
+### [ALL VUES LIST](https://github.com/AdrianWeaver/transcendence/wiki/Vues)
 
 ### CONCEPTS

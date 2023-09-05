@@ -19,9 +19,8 @@ Welcome to the transcendence wiki!
 
 ### [CHAT]()
 ### [GAME](https://github.com/AdrianWeaver/transcendence/wiki/Le-JEU)
-## EXTERNAL RESOURCES
-***
 
 ### [ALL VUES LIST](https://github.com/AdrianWeaver/transcendence/wiki/Vues)
-
+## EXTERNAL RESOURCES
+***
 ### CONCEPTS

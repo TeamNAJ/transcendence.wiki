@@ -27,7 +27,7 @@ Possible `close #` for commits that solve issues.
 Good practices also include not over-using the `git add .` and `git add *` (prefer `git add -u` and manual addition of new files)  
 Never use `git commit -m` use `git commit` instead and take the time to write decent messages.  
 
-# Commit frequency:  
+# Commit frequency  
 You SHOULD commit regularly, small commits make good commits.  
 If your commit is 100+ lines modified, it's likely you should have split it in several small commits.  
 The idea behind this is that if you split in several small commits and one of them includes an error you can `git revert` it easily.  

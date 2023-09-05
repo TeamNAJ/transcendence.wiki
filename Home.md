@@ -10,12 +10,12 @@ Welcome to the transcendence wiki!
 ## [VUES](https://github.com/AdrianWeaver/transcendence/wiki/Vues)
 ***
 
-### [USER]()
-* #### [AUTH]()
-* #### [LEADERBOARD]()
-* #### [FRIENDLIST]()
-* #### [STATS]()
-* #### [HISTORIQUE]()
+### [USER](https://github.com/AdrianWeaver/transcendence/wiki/USER)
+* #### [AUTH](https://github.com/AdrianWeaver/transcendence/wiki/USER#auth)
+* #### [LEADERBOARD](https://github.com/AdrianWeaver/transcendence/wiki/USER#leaderboard)
+* #### [FRIENDLIST](https://github.com/AdrianWeaver/transcendence/wiki/USER#friendlist)
+* #### [STATS](https://github.com/AdrianWeaver/transcendence/wiki/USER#stats)
+* #### [HISTORIQUE](https://github.com/AdrianWeaver/transcendence/wiki/USER#historique)
 
 ### [CHAT]()
 ### [GAME](https://github.com/AdrianWeaver/transcendence/wiki/Le-JEU)

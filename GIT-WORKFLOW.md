@@ -18,7 +18,7 @@ The `TAG` can be one of the following only:
 `ADD` : adding a new feature, a new file of importance.  
 `UPDATE` : Updating an existing code/feature.  
 `WIP` : this is a work in progress, this is not allowed on master.  
-`MERGE` : Mandatory for a pull request.  
+`MERGE` : Mandatory for a pull request. (only on a pull-request, should not be commited like that). 
 `FIX` : self explanatory, this fixes an issue (make sure to include Close# to linked issues).  
 `REWORK` : rewriting the code to make it cleaner, this is not supposed to change the way it behaves.  
 
